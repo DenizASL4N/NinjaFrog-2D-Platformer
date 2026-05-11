@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
-using TMPro; // Eğer TextMeshPro kullanırsan bu gerekebilir ama biz normal Text kullanıyoruz
+using TMPro; 
 
 public class DamagePopup : MonoBehaviour
 {
